@@ -1,5 +1,5 @@
 [phases.setup]
-nixPkgs = ["nodejs", "cairo", "pango", "libjpeg", "giflib", "librsvg", "pixman"]
+nixPkgs = ["nodejs", "cairo", "pango", "libjpeg", "giflib", "librsvg", "pixman", "libuuid"]
 
 [phases.install]
 cmds = ["npm ci"]
