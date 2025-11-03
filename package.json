@@ -1,18 +1,19 @@
 {
-  "name": "nodejs",
+  "name": "image-generator-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "API tool for generating custom images with different templates",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node index.js"
   },
-  "keywords": [],
+  "keywords": ["image", "generator", "api", "bot"],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "@types/node": "^22.13.11",
-    "axios": "^1.13.1",
-    "canvas": "^3.2.0",
-    "express": "^5.1.0"
+    "axios": "^1.7.9",
+    "canvas": "^2.11.2",
+    "express": "^4.21.2"
   }
 }
